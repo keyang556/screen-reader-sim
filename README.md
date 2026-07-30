@@ -2,7 +2,7 @@
 
 一個讓明眼人親身體驗螢幕閱讀器使用者日常困難的網頁遊戲。
 
-🎮 [**線上體驗**](#)： http://keyang556.github.io/screen-reader-sim
+🎮 [**線上體驗**](http://keyang556.github.io/screen-reader-sim)
 
 \---
 
